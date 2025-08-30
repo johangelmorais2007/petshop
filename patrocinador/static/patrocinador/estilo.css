@@ -1,0 +1,53 @@
+body{
+    color: rgb(0, 0, 0);
+}
+
+
+
+.principal3 {
+  height: 120px;
+  color: #000000; 
+  flex-direction: center;
+  border: 15px solid #000000;
+  display: flex;
+  justify-content: center;
+  background-color: #ffee00;
+  font-size: 30px;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+
+}
+.ney{
+  
+  height: 600px;
+  color: #000000; 
+  flex-direction: center;
+  border: 10px solid #ffffff;
+  display: flex;
+  justify-content: center;
+  background-color: #000000;
+
+}
+.xbox{
+  
+  height: 500px;
+  color: #000000; 
+  flex-direction: center;
+  border: 10px solid  #ffffff;
+  display: flex;
+  justify-content: center;
+  background-color: #000000;
+
+}
+.nissan{
+  
+  height: 500px;
+  color:  #000000;
+  flex-direction: center;
+  border: 10px solid #ffffff;
+  display: flex;
+  justify-content: center;
+  background-color: #000000 ;
+  
+  
+
+}

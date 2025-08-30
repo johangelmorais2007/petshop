@@ -1,0 +1,34 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Adote um Amigo</title>
+    
+    <link rel="stylesheet" href="{% static 'homedeadocao/estilo.css' %}">
+  </head>
+  <body>
+    <main class="split">
+      
+      <section class="pane gato" aria-labelledby="titulo-gatos">
+        <div class="content">
+          <h1 id="titulo-gatos">Adotar Gatos</h1>
+          <p>Carinhosos, independentes e cheios de personalidade.</p>
+          
+          <a class="btn" href="{% url 'gato' %}" role="button">Quero um gato</a>
+        </div>
+      </section>
+
+      
+      <section class="pane cachorro" aria-labelledby="titulo-cachorros">
+        <div class="content">
+          <h1 id="titulo-cachorros">Adotar Cachorros</h1>
+          <p>Leais, brincalhões e companheiros para todas as horas.</p>
+          
+          <a class="btn" href="{% url 'caes' %}" role="button">Quero um cachorro</a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

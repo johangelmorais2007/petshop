@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #3b3c53;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.contato-container {
+    text-align: center;
+    background-color: #000000;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 300px;
+}
+
+.imagem-contato {
+    width: 200px; /* Aumentando a largura */
+    height: 200px; /* Aumentando a altura */
+    border-radius: 50%; /* Mantendo a forma circular */
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+
+.informacoes-contato h2 {
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.informacoes-contato p {
+    color: #fffafa;
+    font-size: 14px;
+}

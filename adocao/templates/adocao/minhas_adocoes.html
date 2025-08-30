@@ -1,0 +1,21 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escolha uma opção</title>
+  <link rel="stylesheet" href="{% static 'adocao/minhas_adocoes.css' %}">
+</head>
+<body>
+    <h2>Minhas Adoções</h2>
+    <ul>
+        {% for adocao in adocoes %}
+        <li>{{ adocao.animal.nome }} ({{ adocao.animal.get_tipo_display }}) em {{ adocao.data_adocao }}</
+        {% empty %}
+        <li>Você ainda não adotou nenhum animal</li>
+        {% endfor %}
+    </ul>
+
+</body>
+</html>

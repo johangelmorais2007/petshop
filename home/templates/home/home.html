@@ -1,0 +1,52 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Shop</title>
+    <link rel="stylesheet" href="{% static 'home/estilo.css' %}">
+</head>
+<body>
+    <header>
+        <nav class="navbar section-content">
+            <a href="#" class="nav-logo">
+                <h2 class="logo-text">🐾 PETSHOP</h2>
+            </a>
+            <ul class="nav-menu">
+                
+                <li class="nav-item">
+                    <a href="{% url 'lista_animais'%}" class="nav-link">Adotar</a>
+                </li>
+                <li class="nav-item">
+                    <a href="{% url 'login'%}" class="nav-link">Login</a>
+                </li>
+                <li class="nav-item">
+                    <a href="{% url 'patrocinador'%}" class="nav-link">Patrocinador</a>
+                </li>
+                <li class="nav-item">
+                    <a href="{% url 'contato'%}" class="nav-link">Contato</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero-section">
+            <div class="section-content">
+                 <div class= "hero-details">
+                        <h2 class="title"> MELHOR LUGAR PRA ENCONTRAR UM AMIGAO</h2>
+                        <h3 class="subtitle"> Em busca de uma melhor amigo? esse melhor lugar q amigo
+                        vemha Adotar um</h3>
+                        <p class="description"> bem-vindo ao nosso lar e que voce 
+                        consiga dar um lar a</p>
+                    <div class="buttons">
+                            <a href="{% url 'minhas_adocoes'%}" class="button order-now">Pet adotados</a>
+                            <a href="{% url 'doar_animal'%}" class="button contact-us">DOAR</a>
+                    </div>
+                 </div>
+                
+            </div>
+        </section>
+    </main>
+</body>
+</html>
